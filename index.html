@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أخصائي Odoo ERP — Freelance Odoo Specialist</title>
+  <meta name="description" content="أخصائي Odoo ERP مستقل: تنفيذ وتخصيص ودعم وحدات Payroll و Accounting و CRM و HR و Project. Freelance Odoo ERP specialist — implementation, customization, support & training." />
+  <meta name="author" content="Faris — Odoo ERP Specialist" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="أخصائي Odoo ERP — Freelance Odoo Specialist" />
+  <meta property="og:description" content="تنفيذ وتخصيص ودعم نظام Odoo ERP عن بُعد. Payroll · Accounting · CRM · HR · Project." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+/* =========================================================
+   Odoo ERP Specialist — Premium Bilingual Portfolio
+   Author: (your name) — edit freely
+   ========================================================= */
+
+:root {
+  /* Brand palette (Odoo-inspired) */
+  --brand: #714B67;
+  --brand-2: #875A7B;
+  --accent: #00A09D;
+  --accent-2: #21D4B4;
+  --gold: #F4C95D;
+
+  /* Surfaces */
+  --bg: #0d0b14;
+  --bg-2: #14101f;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-2: rgba(255, 255, 255, 0.07);
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  /* Text */
+  --text: #f3f0fa;
+  --muted: #b3aac6;
+  --muted-2: #8b82a3;
+
+  /* Effects */
+  --radius: 20px;
+  --radius-sm: 14px;
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 50px rgba(135, 90, 123, 0.35);
+  --ring: 0 0 0 1px var(--border);
+
+  --maxw: 1180px;
+  --gutter: clamp(18px, 4vw, 48px);
+
+  --font-en: "Poppins", "Inter", system-ui, sans-serif;
+  --font-ar: "Tajawal", "Cairo", system-ui, sans-serif;
+  --font: var(--font-en);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Language direction */
+html[lang="ar"] body { font-family: var(--font-ar); }
+html[dir="rtl"] { text-align: right; }
+
+/* Background ambience */
+.bg-orbs {
+  position: fixed; inset: 0; z-index: -2; overflow: hidden;
+  background:
+    radial-gradient(1200px 700px at 80% -10%, rgba(135,90,123,0.30), transparent 60%),
+    radial-gradient(900px 600px at -10% 20%, rgba(0,160,157,0.20), transparent 60%),
+    linear-gradient(180deg, #0d0b14 0%, #100c1b 60%, #0b0910 100%);
+}
+.orb {
+  position: absolute; border-radius: 50%; filter: blur(80px); opacity: .55;
+  animation: float 18s ease-in-out infinite;
+}
+.orb.a { width: 480px; height: 480px; background: var(--brand); top: -120px; right: -80px; }
+.orb.b { width: 420px; height: 420px; background: var(--accent); bottom: -140px; left: -100px; animation-delay: -6s; }
+.orb.c { width: 320px; height: 320px; background: var(--gold); top: 45%; left: 55%; opacity: .25; animation-delay: -11s; }
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(0, -40px) scale(1.08); }
+}
+
+/* Layout */
+.container { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
+section { padding: clamp(64px, 9vw, 120px) 0; position: relative; }
+
+/* ---------- Navbar ---------- */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  transition: background .3s ease, box-shadow .3s ease, padding .3s ease;
+  padding: 18px 0;
+}
+.nav.scrolled {
+  background: rgba(13, 11, 20, 0.72);
+  backdrop-filter: blur(16px) saturate(140%);
+  box-shadow: 0 1px 0 var(--border);
+  padding: 12px 0;
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.brand-logo { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.05rem; letter-spacing: .3px; }
+.brand-logo .mark {
+  width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+  box-shadow: var(--shadow-glow); font-weight: 800; color: #fff;
+}
+.nav-links { display: flex; align-items: center; gap: 26px; list-style: none; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 500; transition: color .2s; position: relative; }
+.nav-links a:hover { color: var(--text); }
+.nav-links a::after {
+  content: ""; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0;
+  background: linear-gradient(90deg, var(--brand), var(--accent)); transition: width .25s;
+}
+.nav-links a:hover::after { width: 100%; }
+.nav-actions { display: flex; align-items: center; gap: 12px; }
+
+.lang-toggle {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  padding: 8px 14px; border-radius: 999px; font-size: .85rem; font-weight: 600;
+  transition: all .2s; font-family: inherit;
+}
+.lang-toggle:hover { background: var(--surface-2); border-color: var(--border-strong); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: .92rem;
+  text-decoration: none; cursor: pointer; border: 1px solid transparent;
+  transition: transform .15s ease, box-shadow .25s ease, background .25s; font-family: inherit;
+}
+.btn-primary { background: linear-gradient(135deg, var(--brand), var(--accent)); color: #fff; box-shadow: 0 10px 30px rgba(113,75,103,0.45); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 40px rgba(0,160,157,0.45); }
+.btn-ghost { background: var(--surface); color: var(--text); border-color: var(--border); }
+.btn-ghost:hover { background: var(--surface-2); border-color: var(--border-strong); transform: translateY(-2px); }
+
+.nav-toggle { display: none; background: var(--surface); border: 1px solid var(--border); color: var(--text); width: 42px; height: 42px; border-radius: 12px; cursor: pointer; font-size: 1.2rem; }
+
+/* ---------- Hero ---------- */
+.hero { padding-top: clamp(130px, 18vh, 200px); padding-bottom: clamp(60px, 9vw, 110px); }
+.hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 9px; font-size: .82rem; font-weight: 600;
+  color: var(--accent-2); background: rgba(33,212,180,0.08); border: 1px solid rgba(33,212,180,0.25);
+  padding: 7px 15px; border-radius: 999px; margin-bottom: 22px; letter-spacing: .4px;
+}
+.eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 0 4px rgba(33,212,180,0.18); }
+.hero h1 { font-size: clamp(2.3rem, 5.5vw, 4rem); line-height: 1.08; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 22px; }
+.hero h1 .grad { background: linear-gradient(120deg, var(--accent-2), var(--gold) 70%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero p.lead { font-size: clamp(1.02rem, 1.6vw, 1.22rem); color: var(--muted); max-width: 560px; margin-bottom: 32px; }
+.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 38px; }
+.hero-stats { display: flex; gap: 32px; flex-wrap: wrap; }
+.hero-stats .stat .num { font-size: 1.8rem; font-weight: 800; background: linear-gradient(120deg, #fff, var(--muted)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-stats .stat .lbl { font-size: .82rem; color: var(--muted-2); }
+
+/* Hero visual card */
+.hero-card {
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--border); border-radius: 26px; padding: 26px;
+  box-shadow: var(--shadow); position: relative; backdrop-filter: blur(8px);
+}
+.hero-card::before {
+  content: ""; position: absolute; inset: 0; border-radius: 26px; padding: 1px;
+  background: linear-gradient(160deg, rgba(135,90,123,.6), transparent 40%, rgba(0,160,157,.5));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none;
+}
+.hc-head { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.hc-avatar { width: 56px; height: 56px; border-radius: 16px; background: linear-gradient(135deg, var(--brand), var(--accent)); display: grid; place-items: center; font-size: 1.5rem; font-weight: 800; }
+.hc-name { font-weight: 700; font-size: 1.05rem; }
+.hc-role { font-size: .82rem; color: var(--muted); }
+.hc-badge { margin-inline-start: auto; font-size: .72rem; font-weight: 700; color: #0d0b14; background: var(--accent-2); padding: 5px 11px; border-radius: 999px; }
+.hc-modules { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 6px; }
+.hc-mod { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 11px 13px; font-size: .86rem; font-weight: 500; }
+.hc-mod .ic { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: rgba(0,160,157,0.14); font-size: 1rem; }
+.hc-foot { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; font-size: .8rem; color: var(--muted-2); }
+.hc-foot .live { display: inline-flex; align-items: center; gap: 7px; color: var(--accent-2); font-weight: 600; }
+.hc-foot .live .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); animation: pulse 1.6s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(33,212,180,.6);} 70% { box-shadow: 0 0 0 10px rgba(33,212,180,0);} 100% { box-shadow: 0 0 0 0 rgba(33,212,180,0);} }
+
+/* ---------- Section heading ---------- */
+.sec-head { text-align: center; max-width: 720px; margin: 0 auto clamp(40px, 6vw, 64px); }
+.sec-tag { font-size: .82rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--accent-2); }
+.sec-head h2 { font-size: clamp(1.8rem, 4vw, 2.7rem); font-weight: 800; margin: 12px 0 14px; letter-spacing: -0.5px; }
+.sec-head p { color: var(--muted); font-size: 1.04rem; }
+
+/* ---------- Marquee (trust strip) ---------- */
+.strip { padding: 30px 0; border-block: 1px solid var(--border); background: rgba(255,255,255,0.015); overflow: hidden; }
+.marquee { display: flex; gap: 56px; white-space: nowrap; animation: scrollx 26s linear infinite; }
+.marquee span { font-weight: 700; color: var(--muted-2); font-size: 1.05rem; letter-spacing: .5px; display: inline-flex; align-items: center; gap: 12px; }
+.marquee span::before { content: "◆"; color: var(--brand-2); font-size: .7rem; }
+@keyframes scrollx { from { transform: translateX(0);} to { transform: translateX(-50%);} }
+html[dir="rtl"] .marquee { animation-direction: reverse; }
+
+/* ---------- Cards / Services ---------- */
+.grid { display: grid; gap: 22px; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 28px; transition: transform .25s ease, border-color .25s, background .25s, box-shadow .25s; position: relative; overflow: hidden;
+}
+.card:hover { transform: translateY(-6px); border-color: var(--border-strong); background: var(--surface-2); box-shadow: var(--shadow); }
+.card .ic-wrap { width: 56px; height: 56px; border-radius: 15px; display: grid; place-items: center; font-size: 1.6rem; margin-bottom: 18px; background: linear-gradient(135deg, rgba(113,75,103,0.30), rgba(0,160,157,0.22)); border: 1px solid var(--border); }
+.card h3 { font-size: 1.18rem; font-weight: 700; margin-bottom: 9px; }
+.card p { color: var(--muted); font-size: .94rem; }
+.card .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+.card .tags span { font-size: .74rem; font-weight: 600; color: var(--muted); background: var(--surface-2); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; }
+
+/* ---------- Skills ---------- */
+.skills-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.skill { margin-bottom: 20px; }
+.skill-top { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: .92rem; font-weight: 600; }
+.skill-top .pct { color: var(--accent-2); }
+.skill-bar { height: 9px; border-radius: 999px; background: var(--surface-2); overflow: hidden; border: 1px solid var(--border); }
+.skill-fill { height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, var(--brand), var(--accent), var(--accent-2)); transition: width 1.4s cubic-bezier(.22,1,.36,1); }
+.chip-cloud { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { padding: 9px 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); font-size: .86rem; font-weight: 600; color: var(--muted); transition: all .2s; }
+.chip:hover { color: var(--text); border-color: var(--accent); transform: translateY(-2px); }
+
+/* ---------- Timeline / Experience ---------- */
+.timeline { position: relative; max-width: 860px; margin: 0 auto; }
+.timeline::before { content: ""; position: absolute; inset-inline-start: 22px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--brand), var(--accent), transparent); }
+.tl-item { position: relative; padding-inline-start: 64px; margin-bottom: 34px; }
+.tl-item .node { position: absolute; inset-inline-start: 12px; top: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--bg-2); border: 3px solid var(--accent); box-shadow: 0 0 0 4px rgba(0,160,157,0.15); }
+.tl-item .when { font-size: .8rem; font-weight: 700; color: var(--accent-2); letter-spacing: .5px; }
+.tl-item h3 { font-size: 1.16rem; font-weight: 700; margin: 4px 0 4px; }
+.tl-item .org { font-size: .9rem; color: var(--muted); margin-bottom: 8px; }
+.tl-item p { color: var(--muted); font-size: .93rem; }
+
+/* ---------- Projects ---------- */
+.proj { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: transform .25s, border-color .25s, box-shadow .25s; }
+.proj:hover { transform: translateY(-6px); border-color: var(--border-strong); box-shadow: var(--shadow); }
+.proj .top { height: 120px; display: grid; place-items: center; font-size: 2.6rem; background: linear-gradient(135deg, rgba(113,75,103,0.5), rgba(0,160,157,0.4)); position: relative; }
+.proj .top .kpi { position: absolute; bottom: 10px; inset-inline-end: 14px; font-size: .72rem; font-weight: 700; background: rgba(13,11,20,0.6); padding: 5px 11px; border-radius: 999px; backdrop-filter: blur(6px); }
+.proj .body { padding: 22px; }
+.proj h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+.proj p { color: var(--muted); font-size: .9rem; margin-bottom: 14px; }
+.proj .meta { display: flex; flex-wrap: wrap; gap: 7px; }
+.proj .meta span { font-size: .72rem; font-weight: 600; color: var(--accent-2); background: rgba(0,160,157,0.10); border: 1px solid rgba(0,160,157,0.22); padding: 4px 9px; border-radius: 7px; }
+
+/* ---------- Process ---------- */
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.step { position: relative; padding: 28px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.step::before { counter-increment: step; content: "0" counter(step); font-size: 2.4rem; font-weight: 800; background: linear-gradient(135deg, var(--brand-2), var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; display: block; margin-bottom: 12px; }
+.step h3 { font-size: 1.06rem; font-weight: 700; margin-bottom: 8px; }
+.step p { color: var(--muted); font-size: .9rem; }
+
+/* ---------- Job match (response to posting) ---------- */
+.match-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.match { display: flex; gap: 14px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); transition: border-color .2s, background .2s; }
+.match:hover { border-color: var(--accent); background: var(--surface-2); }
+.match .check { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: rgba(33,212,180,0.15); color: var(--accent-2); font-weight: 800; border: 1px solid rgba(33,212,180,0.3); }
+.match .req { font-size: .82rem; color: var(--muted-2); margin-bottom: 3px; }
+.match .ans { font-size: .96rem; font-weight: 600; }
+
+/* ---------- Testimonials ---------- */
+.quote { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; position: relative; }
+.quote .mark { font-size: 3rem; line-height: 1; color: var(--brand-2); font-family: Georgia, serif; }
+.quote p { color: var(--text); font-size: .98rem; margin: 6px 0 18px; }
+.quote .who { display: flex; align-items: center; gap: 12px; }
+.quote .who .av { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--brand), var(--accent)); display: grid; place-items: center; font-weight: 700; }
+.quote .who .nm { font-weight: 700; font-size: .9rem; }
+.quote .who .ro { font-size: .78rem; color: var(--muted); }
+
+/* ---------- Contact / CTA ---------- */
+.cta-box {
+  text-align: center; background: linear-gradient(150deg, rgba(113,75,103,0.35), rgba(0,160,157,0.22));
+  border: 1px solid var(--border-strong); border-radius: 28px; padding: clamp(40px, 7vw, 72px);
+  position: relative; overflow: hidden;
+}
+.cta-box h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; margin-bottom: 14px; }
+.cta-box p { color: var(--muted); max-width: 560px; margin: 0 auto 28px; font-size: 1.05rem; }
+.cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.contact-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 34px; }
+.contact-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 22px; display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); transition: all .2s; }
+.contact-card:hover { border-color: var(--accent); transform: translateY(-3px); background: var(--surface-2); }
+.contact-card .ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 1.3rem; background: rgba(0,160,157,0.14); }
+.contact-card .lbl { font-size: .76rem; color: var(--muted-2); }
+.contact-card .val { font-weight: 600; font-size: .92rem; }
+
+/* ---------- Footer ---------- */
+footer { padding: 40px 0; border-top: 1px solid var(--border); }
+.foot-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.foot-inner p { color: var(--muted-2); font-size: .86rem; }
+.foot-links { display: flex; gap: 18px; }
+.foot-links a { color: var(--muted); text-decoration: none; font-size: .86rem; transition: color .2s; }
+.foot-links a:hover { color: var(--accent-2); }
+
+/* ---------- Reveal animation ---------- */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.22,1,.36,1); }
+.reveal.in { opacity: 1; transform: none; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .skills-wrap { grid-template-columns: 1fr; gap: 28px; }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .match-wrap { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: grid; place-items: center; }
+  .nav-links.open {
+    display: flex; flex-direction: column; position: absolute; top: 70px; inset-inline: var(--gutter);
+    background: rgba(20,16,31,0.96); backdrop-filter: blur(14px); border: 1px solid var(--border);
+    border-radius: 16px; padding: 18px; gap: 14px;
+  }
+  .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+  .hero-stats { gap: 22px; }
+  .foot-inner { flex-direction: column; text-align: center; }
+}
+
+/* Hide elements per active language */
+html[lang="en"] [data-lang="ar"] { display: none !important; }
+html[lang="ar"] [data-lang="en"] { display: none !important; }
+
+</style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23714B67'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>O</text></svg>" />
+</head>
+<body>
+
+  <!-- Ambient background -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb a"></span><span class="orb b"></span><span class="orb c"></span>
+  </div>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo">
+        <span class="mark">O</span>
+        <span>
+          <span data-lang="ar">فارس · أخصائي Odoo</span>
+          <span data-lang="en">Faris · Odoo Specialist</span>
+        </span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#services"><span data-lang="ar">الخدمات</span><span data-lang="en">Services</span></a></li>
+          <li><a href="#skills"><span data-lang="ar">المهارات</span><span data-lang="en">Skills</span></a></li>
+          <li><a href="#experience"><span data-lang="ar">الخبرات</span><span data-lang="en">Experience</span></a></li>
+          <li><a href="#projects"><span data-lang="ar">المشاريع</span><span data-lang="en">Projects</span></a></li>
+          <li><a href="#match"><span data-lang="ar">مطابقة الإعلان</span><span data-lang="en">Job Match</span></a></li>
+          <li><a href="#contact"><span data-lang="ar">تواصل</span><span data-lang="en">Contact</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" data-lang-toggle aria-label="Switch language">
+          <span>🌐</span><span data-lang-label>EN</span>
+        </button>
+        <a href="#contact" class="btn btn-primary" style="padding:9px 18px;">
+          <span data-lang="ar">احجز استشارة</span>
+          <span data-lang="en">Book a Call</span>
+        </a>
+        <button class="nav-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">
+          <span class="dot"></span>
+          <span data-lang="ar">متاح للعمل الحر · دعم عن بُعد</span>
+          <span data-lang="en">Available for freelance · Remote support</span>
+        </span>
+
+        <h1>
+          <span data-lang="ar">أخصائي <span class="grad">Odoo ERP</span><br />يُحوّل عملياتك إلى نظام متكامل</span>
+          <span data-lang="en">Freelance <span class="grad">Odoo ERP</span><br />Specialist for your business</span>
+        </h1>
+
+        <p class="lead">
+          <span data-lang="ar">تنفيذ وتخصيص ودعم وحدات Odoo: الرواتب، المحاسبة، إدارة علاقات العملاء، الموارد البشرية، والمشاريع — مع أتمتة سير العمل وتدريب الفريق، عن بُعد وبجدول مرن.</span>
+          <span data-lang="en">Implementation, customization & support across Odoo Payroll, Accounting, CRM, HR and Project — with workflow automation and staff training, remotely and on a flexible schedule.</span>
+        </p>
+
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">
+            <span data-lang="ar">ابدأ مشروعك</span><span data-lang="en">Start a project</span> →
+          </a>
+          <a href="#projects" class="btn btn-ghost">
+            <span data-lang="ar">استعرض الأعمال</span><span data-lang="en">View work</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><div class="num"><span data-count="7">7</span>+</div><div class="lbl"><span data-lang="ar">سنوات خبرة</span><span data-lang="en">Years experience</span></div></div>
+          <div class="stat"><div class="num"><span data-count="40">40</span>+</div><div class="lbl"><span data-lang="ar">مشروع منفّذ</span><span data-lang="en">Projects delivered</span></div></div>
+          <div class="stat"><div class="num"><span data-count="12">12</span></div><div class="lbl"><span data-lang="ar">وحدة Odoo</span><span data-lang="en">Odoo modules</span></div></div>
+          <div class="stat"><div class="num"><span data-count="99">99</span>%</div><div class="lbl"><span data-lang="ar">رضا العملاء</span><span data-lang="en">Client satisfaction</span></div></div>
+        </div>
+      </div>
+
+      <!-- Hero card -->
+      <div class="reveal">
+        <div class="hero-card">
+          <div class="hc-head">
+            <div class="hc-avatar">F</div>
+            <div>
+              <div class="hc-name">Faris Al-Rehail</div>
+              <div class="hc-role"><span data-lang="ar">أخصائي Odoo ERP مستقل</span><span data-lang="en">Freelance Odoo ERP Specialist</span></div>
+            </div>
+            <span class="hc-badge"><span data-lang="ar">معتمد</span><span data-lang="en">Certified</span></span>
+          </div>
+
+          <div class="hc-modules">
+            <div class="hc-mod"><span class="ic">💼</span> Payroll</div>
+            <div class="hc-mod"><span class="ic">📊</span> Accounting</div>
+            <div class="hc-mod"><span class="ic">🤝</span> CRM</div>
+            <div class="hc-mod"><span class="ic">👥</span> HR</div>
+            <div class="hc-mod"><span class="ic">📁</span> Project</div>
+            <div class="hc-mod"><span class="ic">📦</span> Inventory</div>
+          </div>
+
+          <div class="hc-foot">
+            <span class="live"><span class="pulse"></span><span data-lang="ar">متاح الآن</span><span data-lang="en">Available now</span></span>
+            <span data-lang="ar">Community + Enterprise</span>
+            <span data-lang="en">Community + Enterprise</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRUST STRIP ===================== -->
+  <div class="strip" aria-hidden="true">
+    <div class="marquee">
+      <span>Odoo Payroll</span><span>Accounting</span><span>CRM</span><span>HR</span><span>Project</span><span>Inventory</span><span>Sales</span><span>Purchase</span><span>Manufacturing</span><span>Studio</span>
+      <span>Odoo Payroll</span><span>Accounting</span><span>CRM</span><span>HR</span><span>Project</span><span>Inventory</span><span>Sales</span><span>Purchase</span><span>Manufacturing</span><span>Studio</span>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag"><span data-lang="ar">الخدمات</span><span data-lang="en">Services</span></span>
+        <h2><span data-lang="ar">وحدات Odoo التي أتقنها</span><span data-lang="en">Odoo modules I master</span></h2>
+        <p>
+          <span data-lang="ar">تهيئة كاملة، تخصيص، تكامل وأتمتة لكل وحدة بما يناسب طبيعة عملك.</span>
+          <span data-lang="en">Full configuration, customization, integration and automation — tailored to how your business actually works.</span>
+        </p>
+      </div>
+
+      <div class="grid grid-3 reveal">
+        <article class="card">
+          <div class="ic-wrap">💼</div>
+          <h3>Odoo Payroll</h3>
+          <p>
+            <span data-lang="ar">إعداد هياكل الرواتب، قواعد الأجور، البدلات والاستقطاعات، نهاية الخدمة، وربطها بالحضور والإجازات.</span>
+            <span data-lang="en">Salary structures, pay rules, allowances & deductions, end-of-service, integrated with attendance and leave.</span>
+          </p>
+          <div class="tags"><span>Salary Rules</span><span>Payslips</span><span>End of Service</span></div>
+        </article>
+
+        <article class="card">
+          <div class="ic-wrap">📊</div>
+          <h3>Accounting</h3>
+          <p>
+            <span data-lang="ar">شجرة حسابات، ضرائب وفواتير، تسويات بنكية، تقارير مالية، وربط الفوترة الإلكترونية.</span>
+            <span data-lang="en">Chart of accounts, taxes & invoicing, bank reconciliation, financial reports and e-invoicing setup.</span>
+          </p>
+          <div class="tags"><span>Tax</span><span>Reconciliation</span><span>Reports</span></div>
+        </article>
+
+        <article class="card">
+          <div class="ic-wrap">🤝</div>
+          <h3>CRM</h3>
+          <p>
+            <span data-lang="ar">خطوط أنابيب المبيعات، أتمتة المتابعات، تسجيل النقاط، وتقارير الأداء للفرق التجارية.</span>
+            <span data-lang="en">Sales pipelines, follow-up automation, lead scoring and performance dashboards for sales teams.</span>
+          </p>
+          <div class="tags"><span>Pipeline</span><span>Automation</span><span>Lead Scoring</span></div>
+        </article>
+
+        <article class="card">
+          <div class="ic-wrap">👥</div>
+          <h3>HR</h3>
+          <p>
+            <span data-lang="ar">ملفات الموظفين، الهيكل التنظيمي، التوظيف، التقييمات، الحضور والإجازات والموافقات.</span>
+            <span data-lang="en">Employee records, org structure, recruitment, appraisals, attendance, leave and approval flows.</span>
+          </p>
+          <div class="tags"><span>Recruitment</span><span>Attendance</span><span>Appraisals</span></div>
+        </article>
+
+        <article class="card">
+          <div class="ic-wrap">📁</div>
+          <h3>Project</h3>
+          <p>
+            <span data-lang="ar">إدارة المهام، الجداول الزمنية، تتبع الأوقات، الربط بالفوترة وتقارير الربحية.</span>
+            <span data-lang="en">Task management, timelines, timesheets, billing integration and profitability reporting.</span>
+          </p>
+          <div class="tags"><span>Tasks</span><span>Timesheets</span><span>Billing</span></div>
+        </article>
+
+        <article class="card">
+          <div class="ic-wrap">⚙️</div>
+          <h3><span data-lang="ar">الأتمتة والتكامل</span><span data-lang="en">Automation & Integration</span></h3>
+          <p>
+            <span data-lang="ar">قواعد آلية، Studio، تقارير مخصصة، وربط Odoo مع أنظمة وواجهات API خارجية.</span>
+            <span data-lang="en">Automated rules, Studio, custom reports, and integrating Odoo with external systems via API.</span>
+          </p>
+          <div class="tags"><span>Studio</span><span>API</span><span>Custom Reports</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag"><span data-lang="ar">المهارات</span><span data-lang="en">Skills</span></span>
+        <h2><span data-lang="ar">خبرة تقنية معمّقة</span><span data-lang="en">Deep technical expertise</span></h2>
+      </div>
+
+      <div class="skills-wrap reveal">
+        <div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">إعداد ومعالجة الرواتب (Payroll)</span><span data-lang="en">Payroll setup & processing</span><span class="pct">95%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="95"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">المحاسبة والتقارير المالية</span><span data-lang="en">Accounting & financial reports</span><span class="pct">92%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="92"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">تخصيص CRM والمبيعات</span><span data-lang="en">CRM & Sales customization</span><span class="pct">90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">إعداد وحدة الموارد البشرية</span><span data-lang="en">HR module configuration</span><span class="pct">93%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="93"></div></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">الأتمتة و Odoo Studio</span><span data-lang="en">Automation & Odoo Studio</span><span class="pct">88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">التطوير (Python / XML / QWeb)</span><span data-lang="en">Development (Python / XML / QWeb)</span><span class="pct">85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">التكامل عبر API و الترحيل</span><span data-lang="en">API integration & data migration</span><span class="pct">87%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="87"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span data-lang="ar">التدريب ودعم المستخدمين</span><span data-lang="en">Training & user support</span><span class="pct">96%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-pct="96"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chip-cloud reveal" style="margin-top:34px; justify-content:center;">
+        <span class="chip">Odoo 14–18</span>
+        <span class="chip">Community</span>
+        <span class="chip">Enterprise</span>
+        <span class="chip">Python</span>
+        <span class="chip">PostgreSQL</span>
+        <span class="chip">XML / QWeb</span>
+        <span class="chip">Odoo.sh</span>
+        <span class="chip">Docker</span>
+        <span class="chip">REST / XML-RPC</span>
+        <span class="chip">Git</span>
+        <span class="chip">Inventory</span>
+        <span class="chip">Manufacturing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag"><span data-lang="ar">المسيرة</span><span data-lang="en">Experience</span></span>
+        <h2><span data-lang="ar">محطات في رحلة العمل</span><span data-lang="en">A track record of delivery</span></h2>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <span class="node"></span>
+          <div class="when">2023 — <span data-lang="ar">حتى الآن</span><span data-lang="en">Present</span></div>
+          <h3><span data-lang="ar">أخصائي Odoo مستقل</span><span data-lang="en">Freelance Odoo Specialist</span></h3>
+          <div class="org"><span data-lang="ar">عملاء متعددون · عن بُعد</span><span data-lang="en">Multiple clients · Remote</span></div>
+          <p><span data-lang="ar">تنفيذ وتخصيص أنظمة Odoo كاملة لشركات في قطاعات التجزئة والخدمات والمقاولات، مع دعم مستمر وتدريب للفرق.</span><span data-lang="en">End-to-end Odoo implementations for retail, services and contracting firms, with ongoing support and team training.</span></p>
+        </div>
+        <div class="tl-item">
+          <span class="node"></span>
+          <div class="when">2020 — 2023</div>
+          <h3><span data-lang="ar">مستشار تطبيقات ERP</span><span data-lang="en">ERP Implementation Consultant</span></h3>
+          <div class="org"><span data-lang="ar">شريك Odoo معتمد</span><span data-lang="en">Certified Odoo Partner</span></div>
+          <p><span data-lang="ar">قيادة مشاريع تطبيق Odoo من تحليل المتطلبات حتى الإطلاق، بما في ذلك ترحيل البيانات وضبط المحاسبة والرواتب.</span><span data-lang="en">Led Odoo rollouts from requirements analysis to go-live, including data migration and Accounting/Payroll setup.</span></p>
+        </div>
+        <div class="tl-item">
+          <span class="node"></span>
+          <div class="when">2018 — 2020</div>
+          <h3><span data-lang="ar">مطوّر / محلل أنظمة</span><span data-lang="en">Developer / Systems Analyst</span></h3>
+          <div class="org"><span data-lang="ar">شركة تقنية</span><span data-lang="en">Technology company</span></div>
+          <p><span data-lang="ar">تطوير وحدات مخصصة وتقارير QWeb وتكاملات API، وبناء أساس قوي في Python و PostgreSQL.</span><span data-lang="en">Built custom modules, QWeb reports and API integrations — a solid foundation in Python & PostgreSQL.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag"><span data-lang="ar">المشاريع</span><span data-lang="en">Projects</span></span>
+        <h2><span data-lang="ar">نماذج من الأعمال</span><span data-lang="en">Selected work</span></h2>
+        <p><span data-lang="ar">أمثلة توضيحية — استبدلها بمشاريعك الفعلية.</span><span data-lang="en">Illustrative examples — replace with your real projects.</span></p>
+      </div>
+
+      <div class="grid grid-3 reveal">
+        <article class="proj">
+          <div class="top">🏭<span class="kpi">-35% <span data-lang="ar">وقت</span><span data-lang="en">time</span></span></div>
+          <div class="body">
+            <h3><span data-lang="ar">أتمتة الرواتب لشركة 250 موظف</span><span data-lang="en">Payroll automation · 250 staff</span></h3>
+            <p><span data-lang="ar">هيكلة قواعد الأجور والربط بالحضور قلّل زمن إعداد الرواتب الشهري بنسبة 35%.</span><span data-lang="en">Restructured pay rules and attendance links, cutting monthly payroll time by 35%.</span></p>
+            <div class="meta"><span>Payroll</span><span>HR</span><span>Attendance</span></div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="top">🛒<span class="kpi">+28% <span data-lang="ar">إغلاق</span><span data-lang="en">close rate</span></span></div>
+          <div class="body">
+            <h3><span data-lang="ar">منظومة CRM لفريق مبيعات</span><span data-lang="en">CRM for a sales team</span></h3>
+            <p><span data-lang="ar">خطوط أنابيب وأتمتة متابعات رفعت معدل إغلاق الصفقات بنسبة 28%.</span><span data-lang="en">Pipelines and follow-up automation lifted deal close rate by 28%.</span></p>
+            <div class="meta"><span>CRM</span><span>Sales</span><span>Automation</span></div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="top">📒<span class="kpi">100% <span data-lang="ar">امتثال</span><span data-lang="en">compliant</span></span></div>
+          <div class="body">
+            <h3><span data-lang="ar">محاسبة وفوترة إلكترونية</span><span data-lang="en">Accounting & e-invoicing</span></h3>
+            <p><span data-lang="ar">ضبط شجرة الحسابات والضرائب والفوترة الإلكترونية لتحقيق امتثال كامل.</span><span data-lang="en">Configured chart of accounts, taxes and e-invoicing for full compliance.</span></p>
+            <div class="meta"><span>Accounting</span><span>Tax</span><span>e-Invoice</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section id="process">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag"><span data-lang="ar">آلية العمل</span><span data-lang="en">Process</span></span>
+        <h2><span data-lang="ar">كيف نعمل معاً</span><span data-lang="en">How we work together</span></h2>
+      </div>
+      <div class="steps reveal">
+        <div class="step">
+          <h3><span data-lang="ar">الاكتشاف</span><span data-lang="en">Discover</span></h3>
+          <p><span data-lang="ar">جلسة لفهم عملياتك ومتطلباتك وتحدياتك الحالية.</span><span data-lang="en">A session to understand your processes, needs and pain points.</span></p>
+        </div>
+        <div class="step">
+          <h3><span data-lang="ar">التهيئة</span><span data-lang="en">Configure</span></h3>
+          <p><span data-lang="ar">إعداد الوحدات وتخصيصها وأتمتة سير العمل حسب احتياجك.</span><span data-lang="en">Set up modules, customize and automate workflows to fit you.</span></p>
+        </div>
+        <div class="step">
+          <h3><span data-lang="ar">الإطلاق</span><span data-lang="en">Launch</span></h3>
+          <p><span data-lang="ar">ترحيل البيانات، الاختبار، والإطلاق الفعلي بثقة.</span><span data-lang="en">Data migration, testing and a confident go-live.</span></p>
+        </div>
+        <div class="step">
+          <h3><span data-lang="ar">الدعم</span><span data-lang="en">Support</span></h3>
+          <p><span data-lang="ar">تدريب الفريق ودعم مستمر بجدول مرن عند الحاجة.</span><span data-lang="en">Team training and ongoing support on a flexible schedule.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== JOB MATCH ===================== -->
+  <section id="match">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag"><span data-lang="ar">مطابقة الإعلان</span><span data-lang="en">Job Match</span></span>
+        <h2><span data-lang="ar">مطابق لكل متطلبات الوظيفة</span><span data-lang="en">A match for every requirement</span></h2>
+        <p><span data-lang="ar">ردّ مباشر على المسؤوليات والمتطلبات المذكورة في الإعلان.</span><span data-lang="en">A direct response to the responsibilities and requirements in the posting.</span></p>
+      </div>
+
+      <div class="match-wrap reveal">
+        <div class="match">
+          <span class="check">✓</span>
+          <div>
+            <div class="req"><span data-lang="ar">تنفيذ وتهيئة وحدات Odoo</span><span data-lang="en">Implement & configure Odoo modules</span></div>
+            <div class="ans"><span data-lang="ar">CRM · Accounting · HR · Payroll · Project — تهيئة كاملة</span><span data-lang="en">CRM · Accounting · HR · Payroll · Project — full setup</span></div>
+          </div>
+        </div>
+        <div class="match">
+          <span class="check">✓</span>
+          <div>
+            <div class="req"><span data-lang="ar">تشخيص المشكلات الفنية وحلها</span><span data-lang="en">Diagnose & resolve technical issues</span></div>
+            <div class="ans"><span data-lang="ar">حل الأعطال عبر مختلف الوحدات بسرعة</span><span data-lang="en">Fast troubleshooting across all modules</span></div>
+          </div>
+        </div>
+        <div class="match">
+          <span class="check">✓</span>
+          <div>
+            <div class="req"><span data-lang="ar">تحسين سير العمل والأتمتة</span><span data-lang="en">Optimize workflows & automation</span></div>
+            <div class="ans"><span data-lang="ar">قواعد آلية و Studio وتقارير مخصصة</span><span data-lang="en">Automated rules, Studio & custom reports</span></div>
+          </div>
+        </div>
+        <div class="match">
+          <span class="check">✓</span>
+          <div>
+            <div class="req"><span data-lang="ar">الإرشاد وأفضل الممارسات والتدريب</span><span data-lang="en">Guidance, best practices & training</span></div>
+            <div class="ans"><span data-lang="ar">تدريب الموظفين ووثائق استخدام واضحة</span><span data-lang="en">Staff training and clear user documentation</span></div>
+          </div>
+        </div>
+        <div class="match">
+          <span class="check">✓</span>
+          <div>
+            <div class="req"><span data-lang="ar">معرفة قوية بإعداد Payroll</span><span data-lang="en">Strong Payroll setup knowledge</span></div>
+            <div class="ans"><span data-lang="ar">خبرة عملية في قواعد الأجور والمعالجة</span><span data-lang="en">Hands-on with pay rules & processing</span></div>
+          </div>
+        </div>
+        <div class="match">
+          <span class="check">✓</span>
+          <div>
+            <div class="req"><span data-lang="ar">دعم عن بُعد بجدول مرن</span><span data-lang="en">Remote support, flexible schedule</span></div>
+            <div class="ans"><span data-lang="ar">متاح عند الطلب وبمرونة كاملة</span><span data-lang="en">Available on-demand with full flexibility</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag"><span data-lang="ar">آراء العملاء</span><span data-lang="en">Testimonials</span></span>
+        <h2><span data-lang="ar">ماذا يقول العملاء</span><span data-lang="en">What clients say</span></h2>
+        <p><span data-lang="ar">اقتباسات توضيحية — استبدلها بآراء عملائك.</span><span data-lang="en">Sample quotes — replace with your clients' words.</span></p>
+      </div>
+      <div class="grid grid-3 reveal">
+        <div class="quote">
+          <div class="mark">”</div>
+          <p><span data-lang="ar">نظّم رواتبنا ومحاسبتنا في وقت قياسي. احترافية عالية ودعم سريع.</span><span data-lang="en">Organized our payroll and accounting in record time. Highly professional and responsive.</span></p>
+          <div class="who"><div class="av">M</div><div><div class="nm">Mohammed A.</div><div class="ro"><span data-lang="ar">مدير مالي</span><span data-lang="en">Finance Manager</span></div></div></div>
+        </div>
+        <div class="quote">
+          <div class="mark">”</div>
+          <p><span data-lang="ar">أتمتة CRM رفعت إنتاجية فريق المبيعات بشكل ملموس.</span><span data-lang="en">CRM automation noticeably boosted our sales team's productivity.</span></p>
+          <div class="who"><div class="av">S</div><div><div class="nm">Sara K.</div><div class="ro"><span data-lang="ar">مديرة مبيعات</span><span data-lang="en">Sales Lead</span></div></div></div>
+        </div>
+        <div class="quote">
+          <div class="mark">”</div>
+          <p><span data-lang="ar">شريك موثوق — يشرح بوضوح ويدرّب الفريق بصبر.</span><span data-lang="en">A reliable partner — explains clearly and trains the team patiently.</span></p>
+          <div class="who"><div class="av">A</div><div><div class="nm">Ahmed R.</div><div class="ro"><span data-lang="ar">مدير عمليات</span><span data-lang="en">Operations Manager</span></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / CTA ===================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2><span data-lang="ar">جاهز لتطوير نظام Odoo لديك؟</span><span data-lang="en">Ready to level up your Odoo?</span></h2>
+        <p><span data-lang="ar">تواصل معي وأرفق احتياجك، وسأرد عليك بخطة عمل واضحة وجدول مرن.</span><span data-lang="en">Reach out with your needs and I'll respond with a clear plan and flexible schedule.</span></p>
+        <div class="cta-actions">
+          <a href="mailto:farisalrehail9@gmail.com" class="btn btn-primary"><span data-lang="ar">راسلني عبر البريد</span><span data-lang="en">Email me</span></a>
+          <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn-ghost"><span data-lang="ar">واتساب</span><span data-lang="en">WhatsApp</span></a>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:farisalrehail9@gmail.com">
+            <span class="ic">✉️</span>
+            <span><span class="lbl"><span data-lang="ar">البريد</span><span data-lang="en">Email</span></span><br /><span class="val">farisalrehail9@gmail.com</span></span>
+          </a>
+          <a class="contact-card" href="#" >
+            <span class="ic">💼</span>
+            <span><span class="lbl">LinkedIn</span><br /><span class="val"><span data-lang="ar">أضف رابطك</span><span data-lang="en">Add your link</span></span></span>
+          </a>
+          <a class="contact-card" href="#">
+            <span class="ic">🌐</span>
+            <span><span class="lbl"><span data-lang="ar">المنصة</span><span data-lang="en">Platform</span></span><br /><span class="val"><span data-lang="ar">مستقل / أب وورك</span><span data-lang="en">Mostaql / Upwork</span></span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container foot-inner">
+      <p>© <span id="year">2026</span> Faris — <span data-lang="ar">أخصائي Odoo ERP. جميع الحقوق محفوظة.</span><span data-lang="en">Odoo ERP Specialist. All rights reserved.</span></p>
+      <div class="foot-links">
+        <a href="#services"><span data-lang="ar">الخدمات</span><span data-lang="en">Services</span></a>
+        <a href="#projects"><span data-lang="ar">المشاريع</span><span data-lang="en">Projects</span></a>
+        <a href="#contact"><span data-lang="ar">تواصل</span><span data-lang="en">Contact</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+/* =========================================================
+   Interactions: language toggle, nav, reveal, skills, counters
+   ========================================================= */
+(function () {
+  "use strict";
+
+  const html = document.documentElement;
+
+  /* ---------- Language toggle (AR <-> EN) ---------- */
+  const STORAGE_KEY = "portfolio-lang";
+
+  function applyLang(lang) {
+    const isAr = lang === "ar";
+    html.setAttribute("lang", isAr ? "ar" : "en");
+    html.setAttribute("dir", isAr ? "rtl" : "ltr");
+    document.querySelectorAll("[data-lang-label]").forEach((el) => {
+      el.textContent = isAr ? "EN" : "ع";
+    });
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+  }
+
+  function initLang() {
+    let saved = null;
+    try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+    const browserAr = (navigator.language || "").toLowerCase().startsWith("ar");
+    applyLang(saved || (browserAr ? "ar" : "ar")); // default Arabic (job posting language)
+  }
+
+  document.querySelectorAll("[data-lang-toggle]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const next = html.getAttribute("lang") === "ar" ? "en" : "ar";
+      applyLang(next);
+    });
+  });
+
+  initLang();
+
+  /* ---------- Navbar scroll state ---------- */
+  const nav = document.querySelector(".nav");
+  const onScroll = () => {
+    if (window.scrollY > 30) nav.classList.add("scrolled");
+    else nav.classList.remove("scrolled");
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Mobile menu ---------- */
+  const toggle = document.querySelector(".nav-toggle");
+  const links = document.querySelector(".nav-links");
+  if (toggle && links) {
+    toggle.addEventListener("click", () => links.classList.toggle("open"));
+    links.querySelectorAll("a").forEach((a) =>
+      a.addEventListener("click", () => links.classList.remove("open"))
+    );
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  const reveals = document.querySelectorAll(".reveal");
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          // animate skills inside
+          e.target.querySelectorAll(".skill-fill").forEach((bar) => {
+            bar.style.width = (bar.getAttribute("data-pct") || "0") + "%";
+          });
+          io.unobserve(e.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+  reveals.forEach((el) => io.observe(el));
+
+  /* ---------- Animated counters ---------- */
+  const counters = document.querySelectorAll("[data-count]");
+  const cIO = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const target = parseFloat(el.getAttribute("data-count"));
+        const suffix = el.getAttribute("data-suffix") || "";
+        const dur = 1600;
+        const start = performance.now();
+        const step = (now) => {
+          const p = Math.min((now - start) / dur, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const val = target * eased;
+          el.textContent = (Number.isInteger(target) ? Math.round(val) : val.toFixed(1)) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+        cIO.unobserve(el);
+      });
+    },
+    { threshold: 0.6 }
+  );
+  counters.forEach((el) => cIO.observe(el));
+
+  /* ---------- Footer year ---------- */
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+})();
+
+</script>
+</body>
+</html>
